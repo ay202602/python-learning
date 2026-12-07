@@ -1,5 +1,9 @@
 # python_learning
 
+> [!NOTE]
+> 現在このリポジトリは更新終了しております。現在はデータ分析・業務自動化用学習用リポジトリに移行しております。
+> 移行先: [data-and-automation-learning](https://github.com/ay202602/data-and-automation-learning)
+
 Pythonの学習記録
 
 ## 学習内容
